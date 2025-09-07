@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat",
+  "description": "A WhatsApp-like chat application where you can talk to different AI personalities powered by the Gemini API.",
+  "requestFramePermissions": []
+}
